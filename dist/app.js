@@ -57,7 +57,7 @@ app.use((0, cors_1.default)({
         'http://localhost:3000',
         'http://localhost:3001',
         'https://paragonfarms.netlify.app',
-        'https://paragonltd.netlify.app/',
+        'https://paragonltd.netlify.app',
         'https://paragonfarmsltd.com',
     ],
     methods: ['GET', 'POST', 'PATCH', 'PUT', 'DELETE'],
